@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "853779166025",
+    "firebase_url": "https://kothafinder-1-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "kothafinder-1",
+    "storage_bucket": "kothafinder-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:853779166025:android:7f80bfb0c4f6a4fcd56098",
+        "android_client_info": {
+          "package_name": "com.example.kothafinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8nak6eSdq6VpCza6D2bmpGYUxEltu0xY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">KothaFinder</string>
+    <string name="title_activity_login">Sign In</string>
+    <string name="title_activity_registration">Create Account</string>
+    <string name="title_activity_forgot_password">Reset Password</string>
+    <string name="title_activity_dashboard">Explore Rooms</string>
+    <string name="title_activity_room_detail">Room Details</string>
+    <string name="title_activity_post_room">Post Room</string>
+    <string name="title_activity_inquiries">Inquiries</string>
+    <string name="title_activity_profile">Profile</string>
+    <string name="title_activity_admin">Admin Moderation</string>
+</resources>
