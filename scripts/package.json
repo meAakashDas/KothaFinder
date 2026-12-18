@@ -1,0 +1,13 @@
+{
+  "name": "kothafinder-demo-seeder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "seed": "node seed-demo-data.mjs",
+    "reset": "node seed-demo-data.mjs --reset"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.2.0"
+  }
+}
